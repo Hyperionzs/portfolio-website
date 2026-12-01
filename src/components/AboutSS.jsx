@@ -38,26 +38,22 @@ export function About() {
   const content = {
     id: {
       title: 'About Me',
+
       aboutItems: [
         {
           icon: <BookOpen size={20} className="text-blue-500" />,
-          mobileText: "Mahasiswa TI, suka React & Laravel.",
-          fullText: "Saya adalah mahasiswa semester 8 di <span class='font-semibold text-blue-600'>Universitas Binaniaga Indonesia</span>, Prodi <span class='font-semibold text-blue-700'>Teknologi Informasi</span>. Passion saya ada di pengembangan web modern menggunakan <span class='px-1 mx-1 bg-pink-50 text-pink-600 font-medium rounded'>React.Js</span>, <span class='px-1 mx-1 bg-pink-50 text-pink-600 font-medium rounded'>Laravel</span>, dan tools digital inovatif lainnya."
+          mobileText: "Lulusan TI dengan fokus Web & Mobile Development.",
+          fullText: "Saya merupakan lulusan Teknologi Informasi dari Universitas Binaniaga Indonesia dengan fokus pada pengembangan aplikasi Web dan Mobile secara Full Stack. Saya memiliki pengalaman profesional sebagai Flutter Developer di PT Wahana Data Utama, dengan kontribusi dalam pengembangan aplikasi presensi karyawan menggunakan Flutter, Dart, Laravel REST API, dan MySQL."
         },
         {
           icon: <Code size={20} className="text-purple-500" />,
-          mobileText: "Belajar dari bug dan eksperimen.",
-          fullText: "Saya percaya bahwa proses belajar tidak pernah berhenti. Di setiap eksperimen, bug, dan baris kode yang ditulis, saya melihat peluang untuk bertumbuh lebih baik. Bagi saya, kegagalan adalah bagian dari proses memahami, <span class='italic font-medium'>bukan alasan untuk berhenti</span>."
-        },
-        {
-          icon: <Dumbbell size={20} className="text-pink-500" />,
-          mobileText: "Gym bikin disiplin dan progresif.",
-          fullText: "Selain dunia teknologi, saya menemukan keseimbangan lewat latihan di gym. Disiplin, konsistensi, dan semangat progres yang saya pelajari di sana sangat selaras dengan dunia coding. Sama seperti membangun sistem, membangun diri juga butuh waktu, iterasi, dan semangat pantang menyerah."
+          mobileText: "Berpengalaman dalam pengembangan fitur dan integrasi API.",
+          fullText: "Pengalaman saya mencakup implementasi fitur aplikasi, integrasi REST API, serta pengujian fungsional dan debugging. Saya mengutamakan proses pengembangan yang terstruktur, penerapan clean code, kemudahan pemeliharaan aplikasi, serta kolaborasi dalam tim untuk membangun solusi yang andal dan sesuai dengan kebutuhan pengguna."
         },
         {
           icon: <Puzzle size={20} className="text-blue-400" />,
-          mobileText: "Memecahkan masalah secara metodis.",
-          fullText: "Saya mendekati masalah dengan cara metodis, memecahnya menjadi komponen yang dapat dikelola untuk mengembangkan solusi yang efektif. Analisis yang cermat dan pemecahan masalah yang sistematis adalah kunci dalam pendekatan saya."
+          mobileText: "Terus mengembangkan kemampuan melalui proyek praktis.",
+          fullText: "Saya terus mengembangkan kompetensi teknis melalui proyek praktis dan eksplorasi teknologi, dengan ketertarikan khusus pada pengembangan solusi digital yang efisien, skalabel, dan berorientasi pada pengguna."
         }
       ],
       modalTitle: "Detail",
@@ -66,26 +62,22 @@ export function About() {
     },
     en: {
       title: 'About Me',
+
       aboutItems: [
         {
           icon: <BookOpen size={20} className="text-blue-500" />,
-          mobileText: "IT Student, passionate about React & Laravel.",
-          fullText: "I'm a 6th semester student at <span class='font-semibold text-blue-600'>Universitas Binaniaga Indonesia</span>, majoring in <span class='font-semibold text-blue-700'>Information Technology</span>. My passion lies in modern web development using <span class='px-1 mx-1 bg-pink-50 text-pink-600 font-medium rounded'>React.Js</span>, <span class='px-1 mx-1 bg-pink-50 text-pink-600 font-medium rounded'>Laravel</span>, and other innovative digital tools."
+          mobileText: "IT graduate focused on Web & Mobile Development.",
+          fullText: "I am an Information Technology graduate from Universitas Binaniaga Indonesia with a focus on Full Stack Web and Mobile Development. I have professional experience as a Flutter Developer at PT Wahana Data Utama, where I contributed to developing an employee attendance application using Flutter, Dart, Laravel REST API, and MySQL."
         },
         {
           icon: <Code size={20} className="text-purple-500" />,
-          mobileText: "Learning from bugs and experiments.",
-          fullText: "I believe the learning process never stops. In every experiment, bug, and line of code written, I see opportunities to grow better. For me, failure is part of the process of understanding, <span class='italic font-medium'>not a reason to stop</span>."
-        },
-        {
-          icon: <Dumbbell size={20} className="text-pink-500" />,
-          mobileText: "Gym builds discipline and progression.",
-          fullText: "Besides the world of technology, I find balance through training at the gym. The discipline, consistency, and spirit of progress I learn there are very much in line with the world of coding. Just like building systems, building oneself also takes time, iteration, and a spirit of perseverance."
+          mobileText: "Experienced in feature development and API integration.",
+          fullText: "My experience includes implementing application features, integrating REST APIs, and conducting functional testing and debugging. I value structured development practices, clean code, maintainability, and collaboration across development teams to build reliable applications that address real user needs."
         },
         {
           icon: <Puzzle size={20} className="text-blue-400" />,
-          mobileText: "Solving problems methodically.",
-          fullText: "I approach problems methodically, breaking them down into manageable components to develop effective solutions. Careful analysis and systematic problem-solving are key to my approach."
+          mobileText: "Continuously developing skills through hands-on projects.",
+          fullText: "I continuously strengthen my technical capabilities through hands-on projects and exploration of emerging technologies, with a particular interest in developing efficient, scalable, and user-oriented digital solutions."
         }
       ],
       modalTitle: "Details",
